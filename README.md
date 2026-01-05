@@ -1,59 +1,52 @@
-# CrudAngularMaterial
+<h1>👤 Cadastro de Clientes – Angular</h1>
+<br>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.4.
+Aplicação desenvolvida em **Angular** com o objetivo de praticar conceitos fundamentais do framework, integração com APIs externas e operações básicas de CRUD.
 
-## Development server
+O sistema permite o **cadastro, consulta, edição e exclusão de clientes**, utilizando formulários com validações, máscaras de input e filtros inteligentes de pesquisa.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## ⚡ Funcionalidades
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 📌 Cadastro de clientes
+- Nome
+- E-mail
+- CPF (com máscara)
+- Data de nascimento (com máscara)
+- UF (carregada dinamicamente via API)
+- Município (carregado via API conforme UF selecionada)
 
-## Code scaffolding
+### 🔍 Consulta de clientes
+- Listagem de todos os clientes cadastrados
+- Filtro de pesquisa por nome
+  - Busca inteligente por **trechos do nome**
+- Edição de clientes existentes
+- Exclusão de clientes
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## ⚙️ Tecnologias utilizadas
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- ``Angular``
+- ``TypeScript``
+- ``HTML / CSS``
+- ``Angular Forms / Reactive Forms``
+- ``Consumo de APIs REST (UF e Municípios)``
+- ``Máscaras de input``
 
-```bash
-ng generate --help
-```
+![Status do projeto](https://img.shields.io/badge/Status-Finalizado-Red)
 
-## Building
+---
 
-To build the project run:
+## 🖥️ Como executar o projeto
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### Pré-requisitos
+- Node.js instalado
+- Angular CLI instalada globalmente
 
 ```bash
-ng e2e
-```
+npm install -g @angular/cli
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
-## Additional Resources
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
